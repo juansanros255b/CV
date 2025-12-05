@@ -1,0 +1,255 @@
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Medium.ttf") format("truetype");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #d2e6ff, #74b0f7, #d2e6ff);
+  line-height: 1.6;
+}
+
+header {
+  background-color: #00029c;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-size: 2.5rem;
+  color: white;
+}
+
+nav {
+  background-color: #1b4f9c;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 0.5rem 0;
+}
+
+nav ul li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  font-family: "Oswald", sans-serif;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  border-radius: 6px;
+}
+
+nav ul li a:hover {
+  background-color: #74b0f7;
+  transform: scale(1.08);
+  color: #00224e;
+}
+
+main {
+  width: 90%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-family: "Oswald", sans-serif;
+  color: white;
+  background-color: #2e86de;
+  text-indent: 15px;
+  padding: 5px 0;
+  margin: 1rem 0;
+}
+
+a[href="#top"] {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #2e86de, #74b0f7);
+  border-radius: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+a[href="#top"]:hover {
+  background: linear-gradient(135deg, #74b0f7, #2e86de);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Oswald", sans-serif;
+  margin-top: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+  overflow-x: auto;
+}
+
+thead {
+  background-color: #2e86de;
+  color: white;
+}
+
+thead th {
+  padding: 0.8rem;
+  text-align: left;
+  font-size: 1rem;
+}
+
+tbody tr {
+  background-color: #f5f9ff;
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e3f0ff;
+}
+
+td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #d1e4ff;
+}
+
+table a {
+  color: #1b4f9c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+table a:hover {
+  text-decoration: underline;
+}
+
+#proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+#proyectos figure {
+  background-color: #f5f9ff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#proyectos img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+#proyectos figcaption {
+  margin-top: 0.5rem;
+  font-family: "Oswald", sans-serif;
+  font-size: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  background-color: #1b4f9c;
+  color: white;
+}
+
+footer ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+footer ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer ul li a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1200px) {
+  main {
+    width: 95%;
+  }
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul li a {
+    font-size: 0.95rem;
+  }
+
+  #proyectos {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav ul li a {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  #proyectos {
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  header h1 {
+    font-size: 4rem;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  nav ul li a {
+    font-size: 1.3rem;
+    padding: 1rem 2rem;
+  }
+
+  #proyectos figure {
+    padding: 1.5rem;
+  }
+}
